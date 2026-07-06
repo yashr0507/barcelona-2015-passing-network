@@ -56,9 +56,3 @@ This project uses the free StatsBomb Open Data dataset.
 - Expected Threat (xT)
 - Multi-match comparisons
 - Team comparison dashboards
-
----
-
-## Output
-
-![Passing Network](passnetwork/barcelona_pass_network_2015.png)
